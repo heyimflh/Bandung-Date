@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showcase Kota Bandung</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #C8B6A6 0%, #A4907C 100%);
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+
+        .custom-nav {
+            background: rgba(0, 0, 0, 0.35);
+            backdrop-filter: blur(8px);
+            transition: background 0.4s ease;
+        }
+        .custom-nav.scrolled {
+            background: linear-gradient(135deg, #C8B6A6 0%, #A4907C 100%) !important;
+        }
+        .nav-link {
+            margin-left: 15px;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #feca57 !important;
+        }
+        .navbar-brand {
+            font-weight: 600;
+            font-size: 1.3rem;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1744343934350-aadc3388ca82?auto=format&fit=crop&q=80&w=1170') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 600;
+            animation: fadeIn 2s ease-in-out;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            animation: fadeIn 2s ease-in-out 0.5s both;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        section {
+            padding: 60px 20px;
+            background: rgba(255, 255, 255, 0.9);
+            color: #333;
+            margin: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* === Perbaikan ukuran gambar atraksi agar seragam === */
+        .attraction-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .btn-custom {
+            background: linear-gradient(45deg, #ff6b6b, #feca57);
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            transition: background 0.3s ease;
+        }
+        .btn-custom:hover {
+            background: linear-gradient(45deg, #feca57, #ff6b6b);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-nav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">MFLH<span style="color:#feca57;">.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#atraksi">Atraksi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kuliner">Kuliner</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Selamat Datang di Kota Bandung</h1>
+            <p>Paris van Java: Kota kreatif dengan kuliner, fashion, dan wisata alam yang memukau.</p>
+            <a href="#tentang" class="btn btn-custom">Jelajahi Sekarang</a>
+        </div>
+    </div>
+
+    <section id="tentang" class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <h2>Tentang Bandung</h2>
+                <p style="text-align: justify;">Bandung adalah kota yang memadukan keindahan alam, budaya Sunda yang ramah, dan kreativitas anak muda dalam satu kesatuan yang hidup. Dijuluki Kota Kembang sekaligus Paris van Java, Bandung dikenal dengan udara sejuknya, dikelilingi pegunungan, serta arsitektur klasik Art Deco yang menambah pesonanya. Kota ini menjadi pusat pariwisata dengan destinasi populer seperti Lembang, Ciwidey, Dago, serta kawasan ikonik seperti Braga dan Gedung Sate. Selain itu, Bandung juga terkenal sebagai surga kuliner yang menawarkan jajanan khas seperti batagor, siomay, seblak, hingga nasi timbel, serta deretan café dan restoran kreatif yang selalu mengikuti tren. Sebagai pusat pendidikan dan industri kreatif, Bandung melahirkan banyak musisi, desainer, seniman, serta inovator muda yang membuat kota ini terus berkembang. Dengan atmosfer yang hangat, kreatif, dan penuh energi, Bandung menjadi kota yang bukan hanya indah untuk dikunjungi, tetapi juga mudah untuk dicintai.</p>
+            </div>
+            <div class="col-md-6">
+                <img src="https://images.unsplash.com/photo-1611638281871-1063d3e76e1f?auto=format&fit=crop&q=80&w=1133" class="img-fluid rounded">
+            </div>
+        </div>
+    </section>
+
+    <section id="atraksi" class="container">
+        <h2 class="text-center">Atraksi Wisata</h2>
+        <div class="row">
+            <div class="col-md-3 text-center">
+                <img src="https://arthagraha.net//img/home/1690372362.jpg" alt="Kiara Artha Park" class="img-fluid mb-3 attraction-img">
+                <h5>Kiara Artha Park</h5>
+                <p>Taman modern Bandung dengan hiburan keluarga lengkap.</p>
+            </div>
+            <div class="col-md-3 text-center">
+                <img src="https://www.agoda.com/wp-content/uploads/2024/06/White-crater-or-Kawah-Putih-Bandung-Indonesia.jpg" alt="Kawah Putih" class="img-fluid mb-3 attraction-img">
+                <h5>Kawah Putih</h5>
+                <p>Danau vulkanik dengan air berwarna putih kehijauan.</p>
+            </div>
+            <div class="col-md-3 text-center">
+                <img src="https://akcdn.detik.net.id/community/media/transentertainment/102120200359465f8fb232e55d6_kawasan.jpg?q=90&w=750" alt="Trans Studio Bandung" class="img-fluid mb-3 attraction-img">
+                <h5>Trans Studio Bandung</h5>
+                <p>Taman hiburan indoor terbesar di Asia Tenggara.</p>
+            </div>
+            <div class="col-md-3 text-center">
+                <img src="https://zjglidcehtsqqqhbdxyp.supabase.co/storage/v1/object/public/atourin/images/destination/bandung/jalan-braga-profile1695282779.jpeg" alt="Jalan Braga" class="img-fluid mb-3 attraction-img">
+                <h5>Jalan Braga</h5>
+                <p>Jalan bersejarah dengan kafe dan toko fashion.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="kuliner" class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <img src="https://res.klook.com/image/upload/q_85/c_fill,w_750/v1596033112/blog/fa4p5oq7bljjnu9wrnf0.jpg" alt="Kuliner Bandung" class="img-fluid rounded">
+            </div>
+            <div class="col-md-6">
+                <h2>Kuliner Khas</h2>
+                <p style="text-align: justify;">Bandung dikenal sebagai salah satu surga kuliner di Indonesia, menawarkan berbagai hidangan khas yang memadukan cita rasa tradisional dan inovasi modern. Mulai dari batagor dan siomay yang menjadi ikon jajanan kota ini, hingga nasi timbel dengan aroma khas daun pisangnya yang selalu menggugah selera. Selain itu, Bandung juga terkenal dengan makanan manis seperti brownies kukus, colenak, dan jajanan kreatif lainnya yang terus berkembang mengikuti tren. Dengan ragam kuliner yang unik, lezat, dan mudah ditemukan di berbagai sudut kota, Bandung menjadi destinasi favorit para pecinta makanan dari seluruh nusantara.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeri" class="container">
+        <h2 class="text-center">Galeri Pemandangan</h2>
+        <div class="gallery row">
+            <div class="col-md-4"><img src="https://heylocal.id/blog/wp-content/uploads/2024/12/heylocal-featured-image-tempat-wisata-di-bandung-seperti-luar-negeri.webp"></div>
+            <div class="col-md-4"><img src="https://storage.googleapis.com/sahabat-pegadaian-asset-prd/20241218-091807_tempat-wisata-di-bandungwebp.webp"></div>
+            <div class="col-md-4"><img src="https://busdiscovery.id/wp-content/uploads/2020/11/10-Tempat-Wisata-Bandung-Selatan-yang-Sejuk-dan-Nyaman-1.jpg"></div>
+            <div class="col-md-4"><img src="https://awsimages.detik.net.id/visual/2021/09/17/dusun-bambu-cisarua-wishnu-pradanadetikcom_169.jpeg?w=650"></div>
+            <div class="col-md-4"><img src="https://bandungfoto.com/wp-content/uploads/2023/04/wisata-ranca-upas-bandung.webp"></div>
+            <div class="col-md-4"><img src="https://cozzy.id/uploads/0000/630/2024/08/15/cozzyid-hotel-murah-hotel-terdekat-penginapan-murah-penginapan-terdekat-booking-hotel-the-lodge-maribaya-surga-wisata-alam-di-lembang-sumber-gambar-superlive.jpg"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Showcase Kota Bandung — Crafted with passion by fvkee_</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        window.addEventListener('scroll', function () {
+            const nav = document.querySelector('.custom-nav');
+            if (window.scrollY > 100) nav.classList.add('scrolled');
+            else nav.classList.remove('scrolled');
+        });
+    </script>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    section.style.opacity = '1';
+                    section.style.transform = 'translateY(0)';
+                }
+            });
+        });
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        });
+    </script>
+
+</body>
+</html>
